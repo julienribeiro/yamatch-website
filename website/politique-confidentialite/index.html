@@ -4,6 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#D7FF00">
+    <!--
+      RÉVISION BROUILLON — 28 décembre 2026 — Assistant de création de Tournoi par IA (Claude, Anthropic).
+      Fonctionnalité NON encore en production. NE PAS fusionner vers `main` ni publier avant l'activation
+      de la fonctionnalité dans l'application : ces textes doivent être publiés EN MÊME TEMPS que l'activation.
+      La date « Dernière mise à jour » ci-dessous est un PLACEHOLDER à fixer à la date réelle de publication.
+      Point à faire valider juridiquement avant publication (voir le rapport de préparation).
+    -->
     <meta name="description" content="Politique de confidentialité Yamatch — collecte, finalités, durée de conservation, sous-traitants et droits RGPD des utilisateurs.">
     <meta name="robots" content="index, follow">
     <meta name="googlebot" content="index, follow">
@@ -45,7 +52,7 @@
         <header class="legal-page-header">
             <p class="legal-page-eyebrow">Données personnelles</p>
             <h1 class="legal-page-title">Politique de confidentialité</h1>
-            <p class="legal-page-updated">Dernière mise à jour : 12 octobre 2026</p>
+            <p class="legal-page-updated">Dernière mise à jour : <span data-placeholder="date-publication">[à compléter à la date de publication]</span> <span data-draft-note>(brouillon du 28 décembre 2026, non publié)</span></p>
         </header>
 
         <div class="legal-page-body">
@@ -105,6 +112,14 @@
                     <li>d'identifiants publicitaires (IDFA Apple, AAID Google)&nbsp;;</li>
                     <li>de données via des SDK d'analytics tiers (pas de Google Analytics, Mixpanel, Segment, etc.).</li>
                 </ul>
+
+                <h3 class="legal-page-subsection-title">2.5 Assistant de création de Tournoi par intelligence artificielle (facultatif)</h3>
+                <p>Lors de la création d'un Tournoi, l'Organisateur peut, s'il le souhaite, utiliser un assistant d'intelligence artificielle pour l'aider à préparer sa configuration. Cette fonctionnalité est <strong>entièrement facultative</strong>&nbsp;: si vous ne l'utilisez pas, ou si vous refusez le consentement, le formulaire de création classique reste intégralement disponible.</p>
+                <p>L'Organisateur saisit un texte libre (au maximum 600 caractères) décrivant son Tournoi ou son déroulé. Après un <strong>consentement explicite mentionnant Claude et la société Anthropic</strong>, ce texte est transmis, via les serveurs de Yamatch, au service d'intelligence artificielle <strong>Claude, édité par Anthropic (société établie aux États-Unis)</strong>. L'assistant propose alors des valeurs de configuration&nbsp;; <strong>l'Organisateur les vérifie, les modifie si nécessaire et reste seul à publier</strong> son Tournoi. L'assistant ne prend aucune décision automatisée et n'a accès ni à vos inscriptions, ni à vos paiements, ni à vos messages.</p>
+                <p><strong>Données transmises à Anthropic&nbsp;:</strong> uniquement le texte que vous saisissez et la date du jour. <strong>Ne sont pas transmis&nbsp;:</strong> vos nom, adresse électronique, numéro de téléphone, localisation, ni identifiant de compte. Le texte étant libre, il pourrait contenir des données personnelles si vous en écrivez&nbsp;: l'application vous recommande de ne pas en saisir.</p>
+                <p><strong>Ce que Yamatch conserve&nbsp;:</strong> la date de votre consentement, le nombre de tentatives, leur résultat, ainsi que le nombre de jetons («&nbsp;tokens&nbsp;») consommés et le coût associé, par tentative, pendant 90&nbsp;jours au maximum. <strong>Yamatch ne conserve ni le texte saisi, ni la réponse de l'assistant, et ne les journalise pas.</strong> À la suppression de votre compte, le consentement est effacé et ces lignes d'usage sont conservées de façon anonyme jusqu'à leur purge.</p>
+                <p><strong>Base légale&nbsp;:</strong> votre consentement (art.&nbsp;6.1.a RGPD), recueilli avant toute transmission et <strong>retirable à tout moment depuis votre Profil</strong>. <strong>Transfert hors Union européenne&nbsp;:</strong> Anthropic étant établie aux États-Unis, ce traitement implique un transfert hors UE, encadré par les clauses contractuelles types de la Commission européenne (voir l'article&nbsp;4). Vos droits (accès, rectification, effacement, opposition, retrait du consentement…) s'exercent dans les conditions de l'article&nbsp;7.</p>
+                <p>Selon les informations publiées par Anthropic (consultées le 28&nbsp;décembre 2026), les données transmises à son interface de programmation et les réponses générées sont <strong>supprimées sous trente (30) jours</strong>, sauf exceptions&nbsp;: conservation pouvant aller jusqu'à deux (2) ans des contenus signalés dans le cadre du respect de sa politique d'usage, ou pour satisfaire à des obligations légales. Anthropic agit en qualité de sous-traitant, dans le cadre d'un accord de traitement des données intégrant des clauses contractuelles types.</p>
             </section>
 
             <section class="legal-page-section">
@@ -125,6 +140,7 @@
                         <tr><td>Affichage des Tournois proches et restauration de la dernière ville recherchée (mémoire de découverte : centre approximatif, rayon et ville facultative)</td><td>Consentement (art. 6.1.a RGPD)</td></tr>
                         <tr><td>Alertes de proximité (centre approximatif de ciblage distinct, retiré à la désactivation des alertes)</td><td>Consentement (art. 6.1.a RGPD)</td></tr>
                         <tr><td>Envoi de notifications push</td><td>Consentement (art. 6.1.a RGPD)</td></tr>
+                        <tr><td>Assistant facultatif de création de Tournoi par IA (transmission du texte saisi à Anthropic pour proposer une configuration)</td><td>Consentement (art. 6.1.a RGPD)</td></tr>
                         <tr><td>Sécurité de la Plateforme, prévention de la fraude</td><td>Intérêt légitime de Yamatch (art. 6.1.f RGPD)</td></tr>
                         <tr><td>Modération des Tournois (restriction de participation d'un joueur par un Organisateur, avec motif)</td><td>Intérêt légitime de Yamatch et des Organisateurs à assurer le bon déroulement et la sécurité des Tournois (art. 6.1.f RGPD)</td></tr>
                         <tr><td>Respect des obligations comptables et fiscales</td><td>Obligation légale (art. 6.1.c RGPD)</td></tr>
@@ -171,6 +187,12 @@
                             <td>Identifiants techniques d'appareil</td>
                             <td>États-Unis (clauses contractuelles types)</td>
                         </tr>
+                        <tr>
+                            <td><strong>Anthropic</strong> (service «&nbsp;Claude&nbsp;»)</td>
+                            <td>Assistant facultatif de création de Tournoi&nbsp;: propose une configuration à partir du texte saisi par l'Organisateur (sur consentement explicite)</td>
+                            <td>Texte libre saisi par l'Organisateur et date du jour (aucun nom, adresse email, téléphone, localisation ou identifiant de compte)</td>
+                            <td>États-Unis (clauses contractuelles types UE&nbsp;; suppression sous 30 jours, exceptions pour contenus signalés jusqu'à 2 ans et obligations légales)</td>
+                        </tr>
                     </tbody>
                 </table>
                 <p>Pour préparer et remettre les commandes, les Organisateurs habilités du Tournoi accèdent à une liste nominative des acheteurs, y compris lorsqu'un acheteur n'est pas inscrit comme Participant. Cette liste présente le pseudo ou, à défaut, le nom disponible dans le compte, les articles, variantes, quantités, montants, états de remise et décisions de remboursement. Elle leur permet de marquer les articles comme remis et de traiter les demandes de remboursement. Cette liste n'est pas publique et ne présente ni adresse email ni identifiants de paiement Stripe ; les accès au contact de participation restent distincts.</p>
@@ -207,6 +229,8 @@
                         <tr><td>Logs de connexion et de sécurité</td><td>Un (1) an (recommandations CNIL)</td></tr>
                         <tr><td>Données de communication (emails support)</td><td>Trois (3) ans à compter du dernier contact</td></tr>
                         <tr><td>Motif de restriction d'un joueur (modération par un Organisateur)</td><td>Pendant toute la durée de la restriction — supprimé dès la levée du blocage par l'Organisateur</td></tr>
+                        <tr><td>Assistant IA — consentement et lignes d'usage associées (date de consentement, nombre et résultat des tentatives, jetons consommés et coût, par tentative)</td><td>90 jours au maximum par tentative&nbsp;; à la suppression du compte, le consentement est effacé et les lignes d'usage sont conservées de façon anonyme jusqu'à leur purge</td></tr>
+                        <tr><td>Assistant IA — texte saisi et réponse de l'assistant</td><td>Non conservés ni journalisés par Yamatch&nbsp;; transmis à Anthropic et supprimés par ce prestataire sous 30 jours (exceptions&nbsp;: contenus signalés jusqu'à 2 ans, obligations légales)</td></tr>
                     </tbody>
                 </table>
                 <p>À l'expiration de ces durées, les données sont supprimées ou anonymisées.</p>
@@ -247,6 +271,8 @@
                 </ul>
                 <p>Yamatch s'engage à répondre à votre demande dans un délai maximum d'un (1) mois, prolongeable de deux (2) mois en cas de complexité.</p>
                 <p>Yamatch pourra vous demander de justifier de votre identité avant de donner suite à votre demande, conformément à l'article 12 du RGPD.</p>
+
+                <p>Le consentement à l'assistant de création de Tournoi par intelligence artificielle peut être retiré à tout moment depuis votre Profil. Son retrait n'affecte pas la licéité des traitements déjà réalisés et n'empêche pas la création de Tournois via le formulaire classique.</p>
 
                 <h3 class="legal-page-subsection-title">Recours auprès de la CNIL</h3>
                 <p>Si vous estimez, après nous avoir contactés, que vos droits ne sont pas respectés, vous pouvez introduire une réclamation auprès de la Commission Nationale de l'Informatique et des Libertés (CNIL) :</p>
